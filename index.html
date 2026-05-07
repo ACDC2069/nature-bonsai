@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonsai Time | Neural Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./src/css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/blazeface"></script>
+</head>
+
+<body
+    class="text-slate-800 min-h-screen font-sans selection:bg-green-200 selection:text-green-900 overflow-hidden bg-black">
+    <div id="app" class="view-transition h-screen w-screen relative"></div>
+    <script type="module" src="./src/js/app.js"></script>
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { nature: { leaf: '#4ade80', trunk: '#78350f', text: '#1e293b' } } } }
+        }
+    </script>
+</body>
+
+</html>
